@@ -25,6 +25,6 @@ docker-compose status
 * Desplegar docker-compose:
 docker-compose up -d
 * Encender el motor la base de datos docker:
-docker-compose start:
+docker-compose start
 * Apagar el motor la base de datos con docker:
 docker-compose stop
